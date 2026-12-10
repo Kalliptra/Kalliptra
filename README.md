@@ -15,16 +15,3 @@ Mobile Application Developer at **25 Proje Teknoloji** in Istanbul, building and
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/sametsoydan/)
-
-
-
-
-
-
-
-
-
-
-
-
-
